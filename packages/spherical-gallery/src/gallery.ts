@@ -261,10 +261,6 @@ export class GalleryController {
     heading.className = 'sg-heading'
     const h = this.doc.createElement('h1')
     h.textContent = this.options.title ?? 'Gallery'
-    const dot = this.doc.createElement('span')
-    dot.textContent = '.'
-    dot.setAttribute('aria-hidden', 'true')
-    h.append(dot)
     const p = this.doc.createElement('p')
     p.textContent =
       this.view === 'grid'
