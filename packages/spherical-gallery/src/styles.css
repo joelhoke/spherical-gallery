@@ -40,12 +40,9 @@
 .sg-heading h1 {
   margin: 0;
   font:
-    500 clamp(1.8rem, 2.7vw, 2.5rem)/1.1 var(--sg-display-font, system-ui),
+    700 clamp(1.8rem, 2.7vw, 2.5rem)/1.1 var(--sg-display-font, system-ui),
     sans-serif;
-  letter-spacing: -0.06em;
-}
-.sg-heading h1 > span {
-  color: var(--sg-accent, var(--sg-default-accent));
+  letter-spacing: -0.03em;
 }
 .sg-heading p {
   font-size: 0.65rem;
